@@ -1307,7 +1307,7 @@
             },
             {
               "type": "showDialogue",
-              "text": "Five stone pipes stand in a wall of wet rock. Water jumps from one, then another, then another, and each one hums. The tide is playing them. The pipes stand in a neat row, smallest to largest, and the tune limps."
+              "text": "Five stone pipes stand in a wall of wet rock. Water jumps from one, then another, then another, and each one hums. The tide is playing them. The pipes stand in a neat row, smallest to largest, and the tune limps. On the left, a door with a key on it leads to the harbourmaster's office."
             }
           ]
         }
@@ -2717,7 +2717,7 @@
       "id": "hint-desk-open",
       "requiredFlagNotSet": "desk_open",
       "when": [],
-      "nudgeText": "How does a boat come home? The last page of the orders says it in three things.",
+      "nudgeText": "The door on the left of the gallery leads to the office, and the desk there is locked. How does a boat come home? The last page of the orders says it in three things.",
       "explicitSolutionText": "In the gallery, take the door on the left to the office. Click the desk and set the rings to star, anchor, key."
     },
     {
